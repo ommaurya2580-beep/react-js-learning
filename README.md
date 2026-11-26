@@ -1,0 +1,40 @@
+# React JS Learning Journey
+
+A practical, day-by-day journey to learn React.js from the basics to building real projects.
+
+## Learning Roadmap
+
+| Day | Topic | Status |
+|---|---|---|
+| 1 | React Introduction & Setup | In progress |
+| 2 | JSX | Upcoming |
+| 3 | Components | Upcoming |
+| 4 | Props | Upcoming |
+| 5 | State & useState | Upcoming |
+| 6 | Event Handling | Upcoming |
+| 7 | Conditional Rendering | Upcoming |
+| 8 | Lists & Keys | Upcoming |
+| 9 | useEffect | Upcoming |
+| 10 | Forms | Upcoming |
+| 11+ | Hooks, Context, Routing, APIs, testing and projects | Upcoming |
+
+## Repository Structure
+
+```text
+react-js-learning/
+├── README.md
+└── notes/
+    └── 01-react-introduction/
+        ├── README.md
+        └── examples/
+            └── first-component.jsx
+```
+
+## How to Use This Repository
+
+- Read the topic notes in order.
+- Run and modify the code examples.
+- Complete the practice tasks before moving to the next topic.
+- Review the interview questions after each topic.
+
+Each update should add a small, useful piece of learning material or improve an existing example.

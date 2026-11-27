@@ -6,8 +6,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 
 | Day | Topic | Status |
 |---|---|---|
-| 1 | React Introduction & Setup | In progress |
-| 2 | JSX | Upcoming |
+| 1 | React Introduction & Setup | Complete |
+| 2 | JSX | In progress |
 | 3 | Components | Upcoming |
 | 4 | Props | Upcoming |
 | 5 | State & useState | Upcoming |
@@ -24,16 +24,20 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 react-js-learning/
 ├── README.md
 └── notes/
-    └── 01-react-introduction/
+    ├── 01-react-introduction/
+    │   ├── README.md
+    │   └── examples/
+    │       └── first-component.jsx
+    └── 02-jsx/
         ├── README.md
         └── examples/
-            └── first-component.jsx
+            └── jsx-basics.jsx
 ```
 
 ## How to Use This Repository
 
 - Read the topic notes in order.
-- Run and modify the code examples.
+- Run and modify the code examples in a Vite React project.
 - Complete the practice tasks before moving to the next topic.
 - Review the interview questions after each topic.
 

@@ -7,8 +7,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 | Day | Topic | Status |
 |---|---|---|
 | 1 | React Introduction & Setup | Complete |
-| 2 | JSX | In progress |
-| 3 | Components | Upcoming |
+| 2 | JSX | Complete |
+| 3 | Components | In progress |
 | 4 | Props | Upcoming |
 | 5 | State & useState | Upcoming |
 | 6 | Event Handling | Upcoming |
@@ -28,10 +28,14 @@ react-js-learning/
     │   ├── README.md
     │   └── examples/
     │       └── first-component.jsx
-    └── 02-jsx/
+    ├── 02-jsx/
+    │   ├── README.md
+    │   └── examples/
+    │       └── jsx-basics.jsx
+    └── 03-components/
         ├── README.md
         └── examples/
-            └── jsx-basics.jsx
+            └── component-composition.jsx
 ```
 
 ## How to Use This Repository

@@ -10,8 +10,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 | 2 | JSX | Complete |
 | 3 | Components | Complete |
 | 4 | Props | Complete |
-| 5 | State & useState | In progress |
-| 6 | Event Handling | Upcoming |
+| 5 | State & useState | Complete |
+| 6 | Event Handling | In progress |
 | 7 | Conditional Rendering | Upcoming |
 | 8 | Lists & Keys | Upcoming |
 | 9 | useEffect | Upcoming |
@@ -37,9 +37,17 @@ react-js-learning/
     │   └── examples/
     │       └── component-composition.jsx
     ├── 04-props/
+    │   ├── README.md
+    │   └── examples/
+    │       └── props-basics.jsx
+    ├── 05-state-usestate/
+    │   ├── README.md
+    │   └── examples/
+    │       └── counter.jsx
+    └── 06-event-handling/
         ├── README.md
         └── examples/
-            └── props-basics.jsx
+            └── event-handling.jsx
 ```
 
 ## How to Use This Repository

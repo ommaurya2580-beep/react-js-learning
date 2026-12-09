@@ -11,8 +11,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 | 3 | Components | Complete |
 | 4 | Props | Complete |
 | 5 | State & useState | Complete |
-| 6 | Event Handling | In progress |
-| 7 | Conditional Rendering | Upcoming |
+| 6 | Event Handling | Complete |
+| 7 | Conditional Rendering | In progress |
 | 8 | Lists & Keys | Upcoming |
 | 9 | useEffect | Upcoming |
 | 10 | Forms | Upcoming |

@@ -12,8 +12,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 | 4 | Props | Complete |
 | 5 | State & useState | Complete |
 | 6 | Event Handling | Complete |
-| 7 | Conditional Rendering | In progress |
-| 8 | Lists & Keys | Upcoming |
+| 7 | Conditional Rendering | Complete |
+| 8 | Lists & Keys | In progress |
 | 9 | useEffect | Upcoming |
 | 10 | Forms | Upcoming |
 | 11+ | Hooks, Context, Routing, APIs, testing and projects | Upcoming |
@@ -44,7 +44,7 @@ react-js-learning/
     │   ├── README.md
     │   └── examples/
     │       └── counter.jsx
-    └── 06-event-handling/
+    ├── 06-event-handling/
         ├── README.md
         └── examples/
             └── event-handling.jsx

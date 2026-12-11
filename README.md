@@ -58,3 +58,10 @@ react-js-learning/
 - Review the interview questions after each topic.
 
 Each update should add a small, useful piece of learning material or improve an existing example.
+
+<!-- cadence-audit:start -->
+## Cadence Maintenance Notes
+### Automated Review: `02-jsx/examples/jsx-basics.jsx`
+- **Summary:** Fix inaccurate calculation displayed in completed topics count.
+- **Details:** The code displays `completedTopics + 1` instead of the actual `completedTopics` value, which creates a misleading UI showing 2 completed topics when only 1 is actually completed.
+<!-- cadence-audit:end -->

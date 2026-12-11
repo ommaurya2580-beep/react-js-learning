@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Fix inaccurate rendered count for completed topics
-// Why: The component defines completedTopics as 1, but renders {completedTopics + 1} which displays 2 instead of the actual value of completedTopics.
+// [Cadence Suggestion] No static bugs found in 02-jsx/examples/jsx-basics.jsx
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

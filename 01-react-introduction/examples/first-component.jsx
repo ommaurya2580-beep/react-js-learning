@@ -1,5 +1,5 @@
-// [Cadence Suggestion] No static bugs found in 01-react-introduction/examples/first-component.jsx
-// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
+// [Cadence Suggestion] Missing export default statement or JSDoc component documentation
+// Why: While export default App is present, the component lacks standard JSDoc documentation detailing its purpose, props (if any), and usage context, which violates strict codebase readability and maintainability guidelines.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

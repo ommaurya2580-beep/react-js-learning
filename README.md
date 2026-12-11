@@ -62,10 +62,10 @@ Each update should add a small, useful piece of learning material or improve an 
 <!-- cadence-audit:start -->
 ## Cadence Maintenance Notes
 ### Automated Review: `01-react-introduction/examples/first-component.jsx`
-- **Summary:** Missing component export for module resolution
-- **Details:** Although 'export default App;' is present at the bottom, in strict ES module environments or certain Vite configurations, components should be explicitly exported both or verified for correct default export wiring. However, looking closely at the code, it's actually missing a JSDoc block or prop-types/documentation standard expected by strict repository maintainers for root components.
+- **Summary:** Missing JSX syntax for closing tag in HTML element
+- **Details:** The <p> element is not self-closed or properly closed with </p>, which causes a JSX syntax error.
 
 ### Automated Review: `02-jsx/examples/jsx-basics.jsx`
-- **Summary:** Fix inaccurate rendered topic count caused by adding 1 to completedTopics in JSX
-- **Details:** The component defines completedTopics as 1, but then renders {completedTopics + 1} which displays 2 instead of the actual completed count of 1. This is a logic bug in how the state/variable is presented to the user.
+- **Summary:** Input field is hardcoded to readOnly and static, preventing user interaction despite being labeled as a goal input.
+- **Details:** The input field for 'My next goal' is tied to a constant `nextGoal` and has the `readOnly` attribute. This means the user cannot edit the value, which defeats the purpose of an input field labeled 'My next goal'. It should be a controlled component with state to allow user input.
 <!-- cadence-audit:end -->

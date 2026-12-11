@@ -1,3 +1,4 @@
+import React from "react";
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

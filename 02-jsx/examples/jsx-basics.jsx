@@ -1,3 +1,5 @@
+// [Cadence Suggestion] Fix inaccurate rendered count for completed topics
+// Why: The component defines completedTopics as 1, but renders {completedTopics + 1} which displays 2 instead of the actual value of completedTopics.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

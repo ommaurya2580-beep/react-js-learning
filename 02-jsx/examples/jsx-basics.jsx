@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Replace readOnly input with span to fix semantic HTML and accessibility issues
-// Why: Using a readOnly input for static text exposes an interactive control to assistive technologies and incorrectly adds the element to the keyboard tab order. Replacing it with a semantic block element like a span or div correctly conveys that the content is non-interactive.
+// [Cadence Suggestion] Replace readOnly input with a semantic span element for static display
+// Why: Using an <input> element with readOnly for static text exposes an unnecessary interactive control to assistive technologies, clutters the keyboard tab order, and violates semantic HTML best practices.
 
 Wait, a strict maintainer might flag that using `readOnly` without `disabled` allows copy-paste but prevents edit, which is subtle. However, a more classic 'bug' in beginners' code is often related to inputs. If the intention was to display static text, an `<input>` is overkill and can cause accessibility issues (read-only inputs should sometimes be `tabIndex={-1}` or replaced by a `<span>` or `<output>`). Using an `<input>` with `readOnly` for a label-value pair is an **accessibility/semantic HTML issue**. Screen readers may announce it as an editable text field depending on context, and it consumes an interactive slot. Replacing it with a `<div>`, `<span>`, or `<output>` is semantically more correct for a read-only goal display.
 

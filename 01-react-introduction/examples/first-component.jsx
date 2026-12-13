@@ -1,4 +1,4 @@
-// [Cadence Suggestion] Add JSDoc documentation to the App component.
+// [Cadence Suggestion] Missing JSDoc documentation for the App component.
 // Why: The component lacks standard JSDoc documentation detailing its purpose, which is a best practice in React projects for maintaining code clarity and aiding developers in understanding the component's intent.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.

@@ -13,8 +13,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 | 5 | State & useState | Complete |
 | 6 | Event Handling | Complete |
 | 7 | Conditional Rendering | Complete |
-| 8 | Lists & Keys | In progress |
-| 9 | useEffect | Upcoming |
+| 8 | Lists & Keys | Complete |
+| 9 | useEffect | In progress |
 | 10 | Forms | Upcoming |
 | 11+ | Hooks, Context, Routing, APIs, testing and projects | Upcoming |
 

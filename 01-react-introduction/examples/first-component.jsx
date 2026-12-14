@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing type and description JSDoc documentation for the exported App component.
-// Why: The code comment indicates an intention to add JSDoc, but it is absent. Strict maintenance standards require that default-exported components include JSDoc with descriptions and return types (`@returns {JSX.Element}`) to ensure IDE support and clarity.
+// [Cadence Suggestion] Missing JSDoc for the default-exported App component.
+// Why: The exported component lacks JSDoc documentation (description and @returns type), which is required by strict maintenance standards for IDE support and clarity.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

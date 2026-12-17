@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Added missing JSDoc documentation to the default-exported App component to satisfy strict maintenance standards and improve IDE tooling support.
-// Why: The `App` component lacks JSDoc comments describing its purpose and return type. For a strict senior code maintenance standard, explicit documentation for entry-point components is required to ensure clarity and consistency across the codebase.
+// [Cadence Suggestion] Missing React component export or filename mismatch in standard instructions
+// Why: The file header comment mentions saving the file as 'src/App.jsx', but the default export function is named 'App' without being assigned properly to the default export declaration style, or the file name implies 'first-component.jsx' while exporting 'App' as default, which can cause confusion with default export naming conventions in beginner tutorials.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

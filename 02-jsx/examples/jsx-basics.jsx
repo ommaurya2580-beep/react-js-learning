@@ -9,7 +9,7 @@ function App() {
   return (
     <main className="learning-card">
       <h1>Hello, {learnerName}!</h1>
-      <p>Topics completed: {completedTopics + 1}</p>
+      <p>Topics completed: {completedTopics}</p>
 
       <div className="goal-section">
         <span className="goal-label">My next goal:</span>

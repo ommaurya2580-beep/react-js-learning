@@ -3,6 +3,10 @@
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 
+/**
+ * Main application entry-point component.
+ * @returns {JSX.Element} The rendered React learner welcome screen.
+ */
 function App() {
   const learnerName = "React Learner";
 

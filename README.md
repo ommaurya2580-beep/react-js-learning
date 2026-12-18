@@ -14,8 +14,8 @@ A practical, day-by-day journey to learn React.js from the basics to building re
 | 6 | Event Handling | Complete |
 | 7 | Conditional Rendering | Complete |
 | 8 | Lists & Keys | Complete |
-| 9 | useEffect | In progress |
-| 10 | Forms | Upcoming |
+| 9 | useEffect | Complete |
+| 10 | Forms & Controlled Components | Complete |
 | 11+ | Hooks, Context, Routing, APIs, testing and projects | Upcoming |
 
 ## Repository Structure
@@ -45,9 +45,16 @@ react-js-learning/
     │   └── examples/
     │       └── counter.jsx
     ├── 06-event-handling/
+    │   ├── README.md
+    │   └── examples/
+    │       └── event-handling.jsx
+    ├── 07-conditional-rendering/
+    ├── 08-lists-and-keys/
+    ├── 09-useeffect/
+    └── 10-forms/
         ├── README.md
         └── examples/
-            └── event-handling.jsx
+            └── controlled-form.jsx
 ```
 
 ## How to Use This Repository
@@ -58,14 +65,3 @@ react-js-learning/
 - Review the interview questions after each topic.
 
 Each update should add a small, useful piece of learning material or improve an existing example.
-
-<!-- cadence-audit:start -->
-## Cadence Maintenance Notes
-### Automated Review: `01-react-introduction/examples/first-component.jsx`
-- **Summary:** Missing JSX syntax for closing tag in HTML element
-- **Details:** The <p> element is not self-closed or properly closed with </p>, which causes a JSX syntax error.
-
-### Automated Review: `02-jsx/examples/jsx-basics.jsx`
-- **Summary:** Input field is hardcoded to readOnly and static, preventing user interaction despite being labeled as a goal input.
-- **Details:** The input field for 'My next goal' is tied to a constant `nextGoal` and has the `readOnly` attribute. This means the user cannot edit the value, which defeats the purpose of an input field labeled 'My next goal'. It should be a controlled component with state to allow user input.
-<!-- cadence-audit:end -->

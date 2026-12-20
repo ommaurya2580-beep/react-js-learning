@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Add missing documentation and clarify component purpose
-// Why: The component lacks any JSDoc or explanatory comments describing its purpose, props (if any), or intended use case, which reduces maintainability and onboarding clarity for new contributors.
+// [Cadence Suggestion] Missing JSDoc documentation
+// Why: The component `App` lacks JSDoc comments describing its purpose, props (none currently, but good practice), and intended use case, which reduces maintainability and onboarding clarity for new contributors.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

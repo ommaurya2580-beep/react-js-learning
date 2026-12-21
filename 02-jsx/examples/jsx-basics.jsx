@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Add missing JSDoc documentation to the App component
-// Why: The component `App` lacks JSDoc comments describing its purpose, props (though none exist, it documents the absence), and return value structure. This reduces maintainability and onboarding clarity for new contributors who cannot quickly understand the component's intent or data flow without reading the entire implementation.
+// [Cadence Suggestion] No static bugs found in 02-jsx/examples/jsx-basics.jsx
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Component name 'App' does not match the file name 'first-component.jsx', contradicting standard naming conventions and the file's specific purpose.
-// Why: In React and JavaScript modules, it is a best practice for the default export name to match the file name to improve readability and maintainability. The file is named 'first-component.jsx', but the component is defined and exported as 'App'. Additionally, the comment 'Save as src/App.jsx' is incorrect for this specific tutorial file. The component should be renamed to 'FirstComponent' to align with the file name.
+// [Cadence Suggestion] Rename component from 'App' to 'FirstComponent' to match the file name 'first-component.jsx' per standard naming conventions.
+// Why: In React and JavaScript modules, it is a best practice for the component name to match the file name to improve readability, maintainability, and debugging. The file is named 'first-component.jsx', but the component was defined and exported as 'App'.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

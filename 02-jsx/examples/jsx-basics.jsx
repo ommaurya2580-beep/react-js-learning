@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Component uses hardcoded constants instead of state/prevent feedback, and lacks accessibility/semantics for the interactive goal section.
-// Why: The code defines `learnerName`, `completedTopics`, and `nextGoal` as immutable constants. This prevents any UI updates or user interaction, contradicting the purpose of a 'JSX basics' demo which should illustrate dynamic rendering via props or state. Additionally, using a generic `div` for the goal section without semantic structure (e.g., `section` or proper styling hooks) and missing key props if lists were to be introduced (though currently a single item, the pattern is static) represents a missed opportunity for best-practice demonstration. However, the most critical 'bug' in the context of a React demo is the lack of reactivity using `useState` or props, making the component fundamentally static rather than component-based.
+// [Cadence Suggestion] Replace hardcoded constants with React state to enable reactivity and correct JSX rendering of the newlines in the introductory comment.
+// Why: Using primitive constants prevents the component from demonstrating dynamic rendering or user interaction, which is a core feature of React. Additionally, the multi-line comment block at the top contains newlines inside a single-line comment syntax (//), which is a syntax error in JavaScript and will prevent the file from parsing correctly.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

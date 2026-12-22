@@ -1,5 +1,5 @@
-// [Cadence Suggestion] No static bugs found in 02-jsx/examples/jsx-basics.jsx
-// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
+// [Cadence Suggestion] Missing documentation and incomplete feature display logic
+// Why: The component defines `completedTopics` but does not provide a mechanism to update it, and lacks JSDoc comments explaining the component's purpose and expected usage. Additionally, there is no input mechanism for `learnerName`, making it hardcoded and less useful for a demo.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

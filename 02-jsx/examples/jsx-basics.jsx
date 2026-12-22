@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing documentation and incomplete feature display logic
-// Why: The component defines `completedTopics` but does not provide a mechanism to update it, and lacks JSDoc comments explaining the component's purpose and expected usage. Additionally, there is no input mechanism for `learnerName`, making it hardcoded and less useful for a demo.
+// [Cadence Suggestion] The component uses hardcoded constant values instead of React state, preventing user interaction and updating the UI.
+// Why: In a React demo meant to showcase JSX basics and interactivity, declaring `learnerName`, `completedTopics`, and `nextGoal` as simple constants prevents them from being updated. Standard practice for such demos, especially when variables like `completedTopics` imply a changing state, is to use the `useState` hook. This allows the component to be interactive (e.g., incrementing a counter or changing a name) rather than static, which limits the educational value of the example.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

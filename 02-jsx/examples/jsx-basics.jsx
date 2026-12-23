@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Resolve conflict between 'Day 2' learning objective and actual code implementation.
-// Why: The file is explicitly labeled 'Day 2: JSX basics' and includes a TODO comment suggesting the replacement of hardcoded constants with state to demonstrate reactivity (a core Day 2 feature). However, the active code uses only hardcoded constants, failing to utilize the `useState` hook. This creates a logical contradiction between the stated intent, the TODO instructions, and the final output.
+// [Cadence Suggestion] The component fails to implement the stated 'Day 2' learning objective (interactivity/reactivity) by using hardcoded constants instead of React state, despite an in-code TODO explicitly requesting `useState` to demonstrate reactivity.
+// Why: The file header and comments indicate this is a 'Day 2' lesson on JSX basics focused on reactivity. However, the implementation uses static constants (`const learnerName = "Om"`, etc.) rather than `useState`. This creates a pedagogical inconsistency where the code does not fulfill the documented intent of demonstrating dynamic UI updates, which is a core feature required for Day 2 level understanding.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Replace hardcoded constants with React state to enable reactivity and correct JSX rendering of the newlines in the introductory comment.
-// Why: Using primitive constants prevents the component from demonstrating dynamic rendering or user interaction, which is a core feature of React. Additionally, the multi-line comment block at the top contains newlines inside a single-line comment syntax (//), which is a syntax error in JavaScript and will prevent the file from parsing correctly.
+// [Cadence Suggestion] Resolve conflict between 'Day 2' learning objective and actual code implementation.
+// Why: The file is explicitly labeled 'Day 2: JSX basics' and includes a TODO comment suggesting the replacement of hardcoded constants with state to demonstrate reactivity (a core Day 2 feature). However, the active code uses only hardcoded constants, failing to utilize the `useState` hook. This creates a logical contradiction between the stated intent, the TODO instructions, and the final output.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

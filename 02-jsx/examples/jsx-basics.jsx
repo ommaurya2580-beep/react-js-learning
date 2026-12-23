@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Replace hardcoded constants with React state to fulfill the 'Day 2' reactivity learning objective and provide interactive demo.
-// Why: The code comments explicitly state the goal is to learn reactivity (Day 2), and a TODO existed for implementation. As written, the component is static and does not demonstrate state changes. Refactoring to use `useState` and adding minimal interactive controls (like an increment button) correctly implements the intended pedagogy and fixes the missing interactivity.
+// [Cadence Suggestion] No static bugs found in 02-jsx/examples/jsx-basics.jsx
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

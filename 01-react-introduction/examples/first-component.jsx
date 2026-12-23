@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing React import statement
-// Why: In environments or bundler configurations that do not use the automatic JSX runtime, omitting 'import React from 'react';' will cause a 'React is not defined' ReferenceError when the JSX is compiled.
+// [Cadence Suggestion] Missing React import statement causes ReferenceError in non-automatic JSX runtime environments.
+// Why: The code uses JSX but does not import React. While modern setups (Vite/Webpack 5+) may use the automatic runtime, explicitly importing React ensures compatibility across all environments and configurations, preventing 'React is not defined' errors.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

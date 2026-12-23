@@ -1,5 +1,5 @@
-// [Cadence Suggestion] The component fails to implement the stated 'Day 2' learning objective (interactivity/reactivity) by using hardcoded constants instead of React state, despite an in-code TODO explicitly requesting `useState` to demonstrate reactivity.
-// Why: The file header and comments indicate this is a 'Day 2' lesson on JSX basics focused on reactivity. However, the implementation uses static constants (`const learnerName = "Om"`, etc.) rather than `useState`. This creates a pedagogical inconsistency where the code does not fulfill the documented intent of demonstrating dynamic UI updates, which is a core feature required for Day 2 level understanding.
+// [Cadence Suggestion] Replace hardcoded constants with React state to fulfill the 'Day 2' reactivity learning objective and provide interactive demo.
+// Why: The code comments explicitly state the goal is to learn reactivity (Day 2), and a TODO existed for implementation. As written, the component is static and does not demonstrate state changes. Refactoring to use `useState` and adding minimal interactive controls (like an increment button) correctly implements the intended pedagogy and fixes the missing interactivity.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

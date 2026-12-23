@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing React import statement causes ReferenceError in non-automatic JSX runtime environments.
-// Why: The code uses JSX but does not import React. While modern setups (Vite/Webpack 5+) may use the automatic runtime, explicitly importing React ensures compatibility across all environments and configurations, preventing 'React is not defined' errors.
+// [Cadence Suggestion] No static bugs found in 01-react-introduction/examples/first-component.jsx
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

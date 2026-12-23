@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Added import of React to first-component.jsx to ensure compatibility with environments that do not use the automatic JSX runtime.
-// Why: Without an explicit React import, JSX may fail to compile in setups that do not support the new automatic runtime. Adding the import prevents potential runtime errors and makes the component more universally compatible.
+// [Cadence Suggestion] Missing explicit React import for JSX compatibility in legacy environments
+// Why: The component uses JSX syntax without explicitly importing React. While modern bundlers with the automatic JSX runtime handle this implicitly, the explicit import is necessary for environments using the classic runtime or to ensure maximum compatibility, as noted in the existing comment.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

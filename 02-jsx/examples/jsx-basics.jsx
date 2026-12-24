@@ -1,5 +1,5 @@
-// [Cadence Suggestion] No static bugs found in 02-jsx/examples/jsx-basics.jsx
-// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
+// [Cadence Suggestion] Export the App component as default
+// Why: Ensure the component is properly exported so it can be imported in main.js/index.js without issues.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

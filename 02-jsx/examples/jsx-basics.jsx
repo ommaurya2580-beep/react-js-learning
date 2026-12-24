@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing JSDoc documentation for component props and return type, and missing explicit return type annotation for the component function, violating strict documentation and type-safety standards for reusable UI components.
-// Why: The component lacks standard JSDoc annotations (@component, @returns) and does not explicitly document its absence of props (or lack of props interface). In a strict maintenance environment, all exported components must have documented interfaces to ensure clarity for consumers and to satisfy linting rules such as `jsdoc/require-jsdoc` and `react/prop-types` (or explicit PropTypes/TSDoc). The absence of documentation is a concrete maintenance risk.
+// [Cadence Suggestion] Missing JSDoc documentation and prop type verification for the App component.
+// Why: In a strict maintenance environment, all UI components require standard JSDoc annotations to explain their purpose, props, and return types, ensuring code clarity and compliance with linting standards.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

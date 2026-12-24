@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing explicit React import for JSX compatibility in legacy/classic runtime environments.
-// Why: The file uses JSX but does not import React. While the automatic JSX runtime (React 17+) handles this implicitly, the classic runtime or certain legacy environments require an explicit `import React from 'react'`. Omitting the import when the runtime is not explicitly set to automatic can cause runtime errors in strict or legacy setups.
+// [Cadence Suggestion] Missing explicit React import for legacy JSX runtime compatibility
+// Why: The component uses JSX syntax but lacks 'import React from "react"'. While modern Vite/React projects use the automatic JSX runtime, relying on this environment-specific behavior creates a runtime error risk in legacy/classic setups or strict mode environments where the classic runtime is active or configured. Adding the explicit import ensures compatibility across all standard React execution contexts.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

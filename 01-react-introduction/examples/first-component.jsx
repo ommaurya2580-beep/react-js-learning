@@ -1,5 +1,5 @@
 // [Cadence Suggestion] Missing explicit React import for JSX compatibility in legacy environments
-// Why: The component uses JSX syntax without explicitly importing React. While modern bundlers with the automatic JSX runtime handle this implicitly, the explicit import is necessary for environments using the classic runtime or to ensure maximum compatibility, as noted in the existing comment.
+// Why: The file uses JSX without importing React. While the automatic JSX runtime (React 17+) handles this implicitly, the classic runtime or certain legacy environments require an explicit `import React from 'react'` or `import { StrictMode } from 'react'` (if using StrictMode, though not applicable here). More critically, modern best practices in codebases aiming for maximum compatibility or when using Babel with the classic runtime configuration require the import. However, the most concrete issue based on the provided hint is the explicit import for JSX compatibility. In many educational or strict setups, omitting the import when the runtime is not explicitly set to automatic causes runtime errors.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

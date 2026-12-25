@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Inline strings should be quoted to prevent potential context issues in JSX.
-// Why: While implicit string literals in JSX can be safe in some contexts, it is a common source of subtle bugs or linter errors to use unquoted strings for labels. Using quoted strings ensures clarity and consistency.
+// [Cadence Suggestion] Missing export statement for App component or default export handling
+// Why: The file contains `export default App;`, but if this is consumed as a module without proper bundler configuration or if imported elsewhere expecting named exports, it can cause module resolution failures. Additionally, the component lacks standard PropTypes or TypeScript definitions for robust maintenance.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

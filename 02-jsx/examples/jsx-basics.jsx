@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Export the App component as default
-// Why: Ensure the component is properly exported so it can be imported in main.js/index.js without issues.
+// [Cadence Suggestion] Inline strings should be quoted to prevent potential context issues in JSX.
+// Why: While implicit string literals in JSX can be safe in some contexts, it is a common source of subtle bugs or linter errors to use unquoted strings for labels. Using quoted strings ensures clarity and consistency.
 // Day 2: JSX basics
 // Copy this component into src/App.jsx in a Vite React project.
 

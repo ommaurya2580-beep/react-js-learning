@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Remove meta-instructional Cadence comments and add proper JSDoc documentation to the App component.
-// Why: The file contains extraneous meta-comments ('[Cadence Suggestion]') that clutter the production source code, and the App component lacks JSDoc documentation describing its purpose and usage within a Vite React project.
+// [Cadence Suggestion] Remove meta-instructional comments and add JSDoc documentation to the App component.
+// Why: The file contains extraneous meta-comments ('[Cadence Suggestion]') that clutter the source code, and the App component lacks JSDoc documentation describing its purpose and usage.
 
 Let's re-read the prompt carefully: "Find ONE concrete bug... or missing documentation". The provided code has a large comment block that claims to be a '[Cadence Suggestion]'. This is not standard code documentation. The actual code lacks any JSDoc explaining what the `App` component renders or its intended context (Vite src/App.jsx). 
 

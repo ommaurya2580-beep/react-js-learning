@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Removed extraneous meta-instructional comments and added standard JSDoc documentation to the App component.
-// Why: The code contained non-standard meta-commentary ('[Cadence Suggestion]...') that clutters the source code and lacks formal documentation (JSDoc) describing the component's purpose, which violates strict code hygiene and documentation standards.
+// [Cadence Suggestion] Remove non-standard meta-commentary and add missing JSDoc documentation for the App component.
+// Why: The file contains meta-instructional comments ('[Cadence Suggestion]') and informal top-level commentary ('// Day 2...') that do not belong in production source code. Additionally, the `App` component lacks standard JSDoc documentation describing its purpose and context, which violates strict code hygiene and documentation standards.
 
 Let's re-read the prompt carefully: "Find ONE concrete bug... or missing documentation". The provided code has a large comment block that claims to be a '[Cadence Suggestion]'. This is not standard code documentation. The actual code lacks any JSDoc explaining what the `App` component renders or its intended context (Vite src/App.jsx). 
 

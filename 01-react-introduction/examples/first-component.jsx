@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing React import for classic JSX runtime compatibility.
-// Why: The component uses JSX syntax but does not import React. While modern setups (like React 17+ with the automatic runtime) inject the import, older setups or specific Babel/Webpack configurations expect React to be in scope. This is a common source of 'React is not defined' errors in mixed environments.
+// [Cadence Suggestion] Missing React import required for classic JSX runtime compatibility.
+// Why: The file utilizes JSX syntax without importing React. While the automatic React runtime (introduced in React 17) handles this implicitly, many environments, legacy configurations, or strict static analysis tools still require `React` to be in scope (e.g., `<React.Fragment>` or older transpilers). This can cause 'React is not defined' errors in mixed-version setups or if the project relies on the classic runtime.
 // Day 1: Your first React component
 // Save as src/App.jsx in a Vite React project.
 

@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Remove meta-instructional comments and add JSDoc documentation to the App component.
-// Why: The file contained non-standard meta-commentary ('[Cadence Suggestion]') and informal notes that violate production code hygiene standards. Additionally, the root App component lacked a JSDoc block describing its purpose and usage context.
+// [Cadence Suggestion] No static bugs found in 02-jsx/examples/jsx-basics.jsx
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 
 Let's re-read the prompt carefully: "Find ONE concrete bug... or missing documentation". The provided code has a large comment block that claims to be a '[Cadence Suggestion]'. This is not standard code documentation. The actual code lacks any JSDoc explaining what the `App` component renders or its intended context (Vite src/App.jsx). 
 

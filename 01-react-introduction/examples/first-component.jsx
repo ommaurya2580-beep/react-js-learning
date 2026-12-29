@@ -1,5 +1,5 @@
 // [Cadence Suggestion] Missing explicit React import for legacy/non-automatic JSX runtime compatibility
-// Why: The code relies on the automatic JSX runtime without importing React. While modern setups often handle this, strict maintainers require explicit imports for portability and compatibility with legacy build configurations where 'React is not defined' would cause a runtime error.
+// Why: The code uses JSX but does not import React. While modern create-react-app or Vite templates use the automatic JSX runtime (react/jsx-runtime), strict maintainers require explicit imports to ensure portability across different build configurations (e.g., legacy classic runtime) where 'React is not defined' would cause a runtime error.
 
 Actually, re-reading the strict maintainer persona: 'Find ONE concrete bug...'. Is there one? 
 If I must find a defect: The variable `learnerName` is a constant. This is fine. 

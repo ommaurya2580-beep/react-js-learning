@@ -1,5 +1,5 @@
-// [Cadence Suggestion] Missing import statement for React or reliance on automatic runtime without explicit compatibility guarantee.
-// Why: The file defines a component using JSX syntax but does not include `import React from 'react'` or `import { jsx } from 'react/jsx-runtime'`. While modern build tools (like recent Vite/Webpack versions) use the automatic JSX runtime which doesn't require importing React, this file is presented as a foundational example for a 'React Learner'. In strict or legacy environments, or if the build configuration is not automatically set to the new runtime, this code will fail with a 'React is not defined' reference error. To ensure maximum portability and adherence to strict maintenance standards for library components, the dependency should be explicit or the runtime behavior explicitly documented.
+// [Cadence Suggestion] Missing explicit React import for legacy/strict runtime compatibility
+// Why: The file relies on the automatic JSX runtime which is not guaranteed in all build environments. As a foundational example cited in the file's own comments, it should explicitly import React to prevent 'React is not defined' errors in legacy or unconfigured setups.
 
 Actually, re-reading the strict maintainer persona: 'Find ONE concrete bug...'. Is there one? 
 If I must find a defect: The variable `learnerName` is a constant. This is fine. 

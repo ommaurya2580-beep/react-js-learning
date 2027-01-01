@@ -1,5 +1,5 @@
 // [Cadence Suggestion] Missing explicit React import for legacy JSX runtime compatibility.
-// Why: While React 17+ introduced the automatic JSX transform, many older build setups, testing frameworks, or strict legacy configurations still rely on the classic JSX runtime. Omitting `import React from 'react'` risks a `ReferenceError: React is not defined` in those environments.
+// Why: While React 17+ introduced the automatic JSX transform, many older build setups, testing frameworks, or strict legacy configurations still rely on the classic JSX runtime. Omitting 'import React from 'react'' risks a 'ReferenceError: React is not defined' in those environments.
 
 Actually, re-reading the strict maintainer persona: 'Find ONE concrete bug...'. Is there one? 
 If I must find a defect: The variable `learnerName` is a constant. This is fine. 

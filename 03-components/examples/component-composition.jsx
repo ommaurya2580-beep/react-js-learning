@@ -1,3 +1,5 @@
+// [Cadence Suggestion] No static bugs found in 03-components/examples/component-composition.jsx
+// Why: Static AST rule scan found no safe code defect to modify; configure GROQ_API_KEY or GEMINI_API_KEY for AI semantic fixes.
 // Day 3: Component composition
 // Copy this example into src/App.jsx in a Vite React project.
 
